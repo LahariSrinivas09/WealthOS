@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Database & Local Data
+*.db
+*.sqlite
+*.sqlite3
+data/*.db
+data/*.json
+!data/.gitkeep
+
+# Environment
+.env
+.env.local
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# SQLite runtime files
+*.db-wal
+*.db-shm
+data/*.db-wal
+data/*.db-shm
+
+# Logs
+*.log
+
+# Environment-specific files
+.env.*
+!.env.example
